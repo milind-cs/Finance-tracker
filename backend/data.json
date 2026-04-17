@@ -1,0 +1,27 @@
+{
+  "transactions": [
+    {
+      "id": "txn_a775bafa1d094a30a005a5d1c9b834fa",
+      "name": "Claude",
+      "amount": 1999.0,
+      "type": "expense",
+      "category": "Other",
+      "date": "2026-04-17",
+      "notes": "",
+      "created_at": "2026-04-17T21:39:20.651777+00:00",
+      "updated_at": "2026-04-17T21:39:20.651777+00:00"
+    },
+    {
+      "id": "txn_ed45f91d23354d328f53686817bc4592",
+      "name": "Slaary",
+      "amount": 65000.0,
+      "type": "income",
+      "category": "Salary",
+      "date": "2026-04-17",
+      "notes": "",
+      "created_at": "2026-04-17T21:40:17.706664+00:00",
+      "updated_at": "2026-04-17T21:40:17.706664+00:00"
+    }
+  ],
+  "budgets": []
+}
